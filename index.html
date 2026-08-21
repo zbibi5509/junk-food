@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>website</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer">
+
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap"
+        rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="bg-zinc-90 text-black">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex justify-between items-center">
+
+            <!-- Logo -->
+
+            <div class="text-2xl sm:text-3xl font-bold text-orange-500">
+
+                <i class="fa-solid fa-burger"></i>
+
+                <span>JunkBite</span>
+
+            </div>
+
+
+            <!-- Menu -->
+
+            <ul class="hidden md:flex gap-8 text-lg">
+
+                <li>
+                    <a href="#" class="hover:text-yellow-400">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/about.html" class="hover:text-yellow-400">
+                        About
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" class="hover:text-yellow-400">
+                        Menu
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" class="hover:text-yellow-400">
+                        Offers
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" class="hover:text-yellow-400">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+
+
+            <!-- Order Button -->
+
+            <button
+                class="hidden md:block bg-orange-500 text-black px-5 py-2 rounded-full font-semibold hover:bg-yellow-400">
+                Order Now
+            </button>
+
+
+            <!-- Mobile Button -->
+
+            <button class="md:hidden text-3xl">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- SECTION 1 -->
+
+    <section class="bg-gray-900 text-white py-12 sm:py-16 md:py-20">
+
+        <div
+            class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row gap-8 md:gap-12 items-center">
+
+            <!-- Image -->
+
+            <div>
+
+                <img
+                    src="assets/media/1cdd6ede566b90f9ae000459779377a8-removebg-preview.png"
+                    alt="Burger"
+                    class="rounded-2xl shadow-lg w-full md:w-1/2">
+
+            </div>
+
+
+            <!-- Content -->
+
+            <div class="max-w-xl">
+
+                <p class="text-orange-500 font-semibold mb-2">
+                    ABOUT US
+                </p>
+
+                <h2 class="text-3xl sm:text-4xl font-bold mb-4">
+                    Serving The Best Junk Food Since 2026
+                </h2>
+
+                <p class="text-gray-300 mb-6">
+                    We serve juicy burgers, crispy fries, cheesy pizzas and refreshing drinks made with premium ingredients. Every bite is packed with flavor and freshness.
+                </p>
+
+                <button
+                    class="bg-orange-500 hover:bg-orange-600 px-6 py-3 rounded-full font-semibold">
+                    Learn More
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- SECTION 2 -->
+
+    <section class="bg-gray-700 py-12 sm:py-16 md:py-20">
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+
+            <div class="text-center mb-12">
+
+                <p class="text-orange-500 font-semibold text-2xl sm:text-3xl">
+                    OUR MENU
+                </p>
+
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">
+                    Popular Dishes
+                </h2>
+
+            </div>
+
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+
+                <!-- Card 1 -->
+
+                <div class="bg-gray-900 rounded-2xl">
+
+                    <img
+                        src="assets/media/a047d54afd7a9f44d0dcedd3f4a89cc5.jpg"
+                        class="w-full h-56 object-cover">
+
+                    <div class="p-6">
+
+                        <h3 class="text-white text-2xl font-bold">
+                            Cheese Burger
+                        </h3>
+
+                        <p class="text-gray-400 mt-2">
+                            Juicy beef patty with melted cheese.
+                        </p>
+
+                        <p class="text-orange-500 text-xl font-bold mt-4">
+                            $12.99
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Card 2 -->
+
+                <div class="bg-gray-900 rounded-2xl">
+
+                    <img
+                        src="assets/media/pizza.jpg"
+                        class="w-full h-56 object-cover">
+
+                    <div class="p-6">
+
+                        <h3 class="text-white text-2xl font-bold">
+                            Pepperoni Pizza
+                        </h3>
+
+                        <p class="text-gray-400 mt-2">
+                            Crispy crust loaded with toppings.
+                        </p>
+
+                        <p class="text-orange-500 text-xl font-bold mt-4">
+                            $15.99
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Card 3 -->
+
+                <div class="bg-gray-900 rounded-2xl">
+
+                    <img
+                        src="assets/media/e54c563a59cac646262b2c330d1559c6.jpg"
+                        class="w-full h-56">
+
+                    <div class="p-6">
+
+                        <h3 class="text-white text-2xl font-bold">
+                            French Fries
+                        </h3>
+
+                        <p class="text-gray-400 mt-2">
+                            Golden crispy fries with sauces.
+                        </p>
+
+                        <p class="text-orange-500 text-xl font-bold mt-4">
+                            $6.99
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- SECTION 3 -->
+
+    <section class="bg-gray-900 py-12 sm:py-16 md:py-20">
+
+        <div class="max-w-5xl mx-auto px-4 sm:px-6">
+
+            <div class="text-center mb-12">
+
+                <p class="text-orange-500 font-semibold">
+                    WHY CHOOSE US
+                </p>
+
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">
+                    We Deliver More Than Just Food
+                </h2>
+
+            </div>
+
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+
+                <!-- Box 1 -->
+
+                <div class="bg-gray-800 p-8 rounded-2xl text-center">
+
+                    <div class="text-5xl mb-4 text-orange-500">
+
+                        <i class="fa-solid fa-burger"></i>
+
+                    </div>
+
+                    <h3 class="text-white text-2xl font-bold mb-3">
+                        Fresh Ingredients
+                    </h3>
+
+                    <p class="text-gray-400">
+                        We use fresh and high-quality ingredients in every meal.
+                    </p>
+
+                </div>
+
+
+
+                <!-- Box 2 -->
+
+                <div class="bg-gray-800 p-8 rounded-2xl text-center">
+
+                    <div class="text-5xl mb-4 text-orange-500">
+
+                        <i class="fa-solid fa-bus"></i>
+
+                    </div>
+
+                    <h3 class="text-white text-2xl font-bold mb-3">
+                        Fast Delivery
+                    </h3>
+
+                    <p class="text-gray-400">
+                        Hot and delicious food delivered right to your doorstep.
+                    </p>
+
+                </div>
+
+
+
+                <!-- Box 3 -->
+
+                <div class="bg-gray-800 p-8 rounded-2xl text-center">
+
+                    <div class="text-5xl mb-4">
+
+                        <i class="fa-solid fa-star text-yellow-500"></i>
+
+                    </div>
+
+                    <h3 class="text-white text-2xl font-bold mb-3">
+                        Best Quality
+                    </h3>
+
+                    <p class="text-gray-400">
+                        Exceptional taste and quality that keeps customers coming back.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================================= -->
+    <!-- SECTION 4 / SECOND LAST SECTION -->
+    <!-- ================================================= -->
+
+    <section class="w-full bg-gray-700">
+
+        <!-- Heading -->
+
+        <div class="text-center mb-16 pt-10 px-4">
+
+            <p class="text-orange-500 text-2xl font-['Lobster']">
+                TESTIMONIALS
+            </p>
+
+            <h2
+                class="text-3xl sm:text-4xl font-bold text-white mt-2 [font-family:'Dancing_Script',cursive]">
+                What Our Customers Say
+            </h2>
+
+        </div>
+
+
+
+        <!-- CARDS -->
+
+        <div
+            class="
+            grid
+            grid-cols-1
+            sm:grid-cols-2
+            lg:grid-cols-3
+            gap-12
+            sm:gap-8
+            lg:gap-8
+            xl:gap-12
+            justify-items-center
+            px-4
+            sm:px-8
+            lg:px-8
+            xl:px-12
+            pb-16
+            ">
+
+
+            <!-- CARD 1 -->
+
+            <div
+                class="
+                w-full
+                max-w-[360px]
+                bg-gray-800
+                rounded-2xl
+                min-h-0
+                lg:min-h-[520px]
+                overflow-visible
+                ">
+
+                <!-- IMAGE -->
+
+                <div
+                    class="
+                    h-[270px]
+                    sm:h-[280px]
+                    lg:h-[290px]
+                    xl:h-[300px]
+                    mx-auto
+                    overflow-visible
+                    ">
+
+                    <img
+                        src="assets/media/noodles1-removebg-preview.png"
+                        class="
+                        pl-4
+                        relative
+                        bottom-12
+                        w-full
+                        max-w-[330px]
+                        h-auto
+                        object-contain
+                        mx-auto
+                        ">
+
+                </div>
+
+
+                <!-- CONTENT -->
+
+                <div class="px-8 pb-6">
+
+                    <div class="flex items-center">
+
+                        <i class="fa-solid fa-star text-lg text-yellow-500"></i>
+
+                        <i class="fa-solid fa-star text-lg text-yellow-500"></i>
+
+                        <i class="fa-solid fa-star text-lg text-yellow-500"></i>
+
+                        <p class="text-2xl text-yellow-500 pl-3">
+                            8.1
+                        </p>
+
+                    </div>
+
+                    <h1 class="font-bold text-xl text-white">
+                        Noodles three
+                    </h1>
+
+                    <h2 class="text-gray-400">
+                        Black plate with
+                    </h2>
+
+                    <h2 class="text-gray-400">
+                        dried shrimps
+                    </h2>
+
+
+                    <div class="flex items-center justify-between mt-1">
+
+                        <span class="text-white">
+                            12$
+                        </span>
+
+                        <i
+                            class="fa-jelly-duo fa-regular fa-plus text-white text-xl border bg-amber-900 rounded-[40%] w-8 h-8 min-w-8 flex items-center justify-center">
+                        </i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- CARD 2 -->
+
+            <div
+                class="
+                w-full
+                max-w-[360px]
+                bg-gray-800
+                rounded-2xl
+                min-h-0
+                lg:min-h-[550px]
+                overflow-visible
+                ">
+
+                <!-- IMAGE -->
+
+                <div
+                    class="
+                    h-[270px]
+                    sm:h-[280px]
+                    lg:h-[290px]
+                    xl:h-[300px]
+                    mx-auto
+                    overflow-visible
+                    ">
+
+                    <img
+                        src="assets/media/noodles_seafood-removebg-preview.png"
+                        class="
+                        pl-3
+                        relative
+                        bottom-24
+                        w-full
+                        max-w-[330px]
+                        h-auto
+                        object-contain
+                        mx-auto
+                        ">
+
+                </div>
+
+
+                <!-- CONTENT -->
+
+                <div class="px-8 pb-6 text-white">
+
+                    <div class="flex items-center">
+
+                        <i class="fa-solid fa-star text-lg text-yellow-500"></i>
+
+                        <i class="fa-solid fa-star text-lg text-yellow-500"></i>
+
+                        <i class="fa-solid fa-star text-lg text-yellow-500"></i>
+
+                        <p class="text-2xl text-yellow-500 pl-3">
+                            9.2
+                        </p>
+
+                    </div>
+
+                    <h1 class="font-bold text-xl text-white">
+                        Noodles one
+                    </h1>
+
+                    <h2 class="text-gray-400">
+                        Noodles spicy boil with
+                    </h2>
+
+                    <h2 class="text-gray-400">
+                        seafood and pork in hot pot
+                    </h2>
+
+                    <h2 class="text-gray-400">
+                        dried shrimps
+                    </h2>
+
+
+                    <div class="flex items-center justify-between mt-1">
+
+                        <span class="text-white">
+                            10$
+                        </span>
+
+                        <i
+                            class="fa-jelly-duo fa-regular fa-plus text-white text-xl border bg-amber-900 rounded-[40%] w-8 h-8 min-w-8 flex items-center justify-center">
+                        </i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- CARD 3 -->
+
+            <div
+                class="
+                w-full
+                max-w-[360px]
+                bg-gray-800
+                rounded-2xl
+                text-white
+                min-h-0
+                lg:min-h-[520px]
+                overflow-visible
+                ">
+
+                <!-- IMAGE -->
+
+                <div
+                    class="
+                    h-[270px]
+                    sm:h-[280px]
+                    lg:h-[290px]
+                    xl:h-[300px]
+                    mx-auto
+                    overflow-visible
+                    ">
+
+                    <img
+                        src="assets/media/7592f529505c44e6b4f2df40204f0c2d-removebg-preview.png"
+                        class="
+                        pl-3
+                        relative
+                        bottom-36
+                        w-full
+                        max-w-[330px]
+                        h-auto
+                        object-contain
+                        mx-auto
+                        ">
+
+                </div>
+
+
+                <!-- CONTENT -->
+
+                <div class="px-8 pb-6">
+
+                    <div class="flex items-center">
+
+                        <i class="fa-solid fa-star text-lg text-yellow-500"></i>
+
+                        <i class="fa-solid fa-star text-lg text-yellow-500"></i>
+
+                        <i class="fa-solid fa-star text-lg text-yellow-500"></i>
+
+                        <p class="text-2xl text-yellow-500 pl-3">
+                            6.5
+                        </p>
+
+                    </div>
+
+                    <h1 class="font-bold text-xl text-white">
+                        Noodles two
+                    </h1>
+
+                    <h2 class="text-gray-400">
+                        Noodles prawn
+                    </h2>
+
+                    <h2 class="text-gray-400">
+                        spicy soup
+                    </h2>
+
+
+                    <div class="flex items-center justify-between mt-1">
+
+                        <span class="text-white">
+                            16$
+                        </span>
+
+                        <i
+                            class="fa-jelly-duo fa-regular fa-plus text-white text-xl border bg-amber-900 rounded-[40%] w-8 h-8 min-w-8 flex items-center justify-center">
+                        </i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="h-auto md:h-[40vh] w-full bg-zinc-90">
+
+        <div
+            class="
+            flex
+            flex-col
+            gap-10
+            p-8
+            md:flex-row
+            md:justify-between
+            md:gap-0
+            md:p-20
+            ">
+
+
+            <!-- Quick Links -->
+
+            <div class="pt-8">
+
+                <h1 class="[font-family:'Dancing_Script',cursive] text-4xl pb-3">
+                    Quicks Links
+                </h1>
+
+                <ul>
+
+                    <li>Our Menu</li>
+                    <li>About US</li>
+                    <li>Our Chefs</li>
+                    <li>Gallery</li>
+                    <li>Reservations</li>
+                    <li>Find A Table</li>
+                    <li>Contact</li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- Bistro -->
+
+            <div>
+
+                <ul class="text-center">
+
+                    <li
+                        class="[font-family:'Dancing_Script',cursive] text-5xl md:text-6xl pb-3">
+                        Bistro
+                    </li>
+
+                    <li class="pb-2 font-semibold text-xl">
+                        OUR GUESTS EAT WELL
+                    </li>
+
+                    <li>
+                        lorem ipsum dolor sit amet lorem are
+                    </li>
+
+                    <li>
+                        Lorem sit amet consectetur adipisicing elit. Quo dolorem ducimus amet.
+                    </li>
+
+                    <li>
+                        liquid commodi obcaecati sint cumque non harum dolore sapiente magni.
+                    </li>
+
+                    <li class="pb-2 font-semibold text-xl pt-2">
+                        Make A Reservation
+                    </li>
+
+                    <li class="pb-2 text-2xl">
+                        +09 876 467 78
+                    </li>
+
+
+                    <div class="pt-8 md:pt-[7rem]">
+
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+
+                        <i class="fa-brands fa-instagram text-2xl"></i>
+
+                        <i class="fa-brands fa-twitter text-2xl"></i>
+
+                        <i class="fa-brands fa-snapchat text-2xl"></i>
+
+                    </div>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- Gallery -->
+
+            <div>
+
+                <h1 class="[font-family:'Dancing_Script',cursive] text-3xl">
+                    LATEST GALLERY
+                </h1>
+
+                <div class="grid grid-cols-2 gap-5">
+
+                    <img
+                        src="assets/media/pizza.jpg"
+                        class="w-full h-24 sm:h-28 object-cover rounded-md">
+
+                    <img
+                        src="assets/media/e54c563a59cac646262b2c330d1559c6.jpg"
+                        class="w-full h-24 sm:h-28 object-cover rounded-md">
+
+                    <img
+                        src="assets/media/c315f238994440a1342f971546a2ce71.jpg"
+                        class="w-full h-24 sm:h-28 object-cover rounded-md">
+
+                       <img 
+                          src="assets/media/a047d54afd7a9f44d0dcedd3f4a89cc5.jpg"
+                           class="w-full h-24 sm:h-28 object-cover rounded-md">
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
