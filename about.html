@@ -40,7 +40,7 @@
             </div>
 
 
-            <!-- Menu -->
+            <!-- Desktop Menu -->
 
             <ul class="hidden md:flex gap-5 lg:gap-8 text-base lg:text-lg items-center">
 
@@ -89,11 +89,76 @@
 
             <!-- Mobile Button -->
 
-            <button class="md:hidden text-3xl">
+            <button
+                id="menuButton"
+                type="button"
+                class="md:hidden text-3xl">
 
-                <i class="fa-solid fa-bars"></i>
+                <i id="menuIcon" class="fa-solid fa-bars"></i>
 
             </button>
+
+        </div>
+
+
+        <!-- ================= MOBILE MENU ================= -->
+
+        <div id="mobileMenu" class="hidden md:hidden">
+
+            <ul class="px-6 pb-5 flex flex-col gap-4 text-lg">
+
+                <li>
+                    <a
+                        href="/index.html"
+                        class="block hover:text-yellow-400">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="/about.html"
+                        class="block hover:text-yellow-400">
+                        About
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="#"
+                        class="block hover:text-yellow-400">
+                        Menu
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="#"
+                        class="block hover:text-yellow-400">
+                        Offers
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="#"
+                        class="block hover:text-yellow-400">
+                        Contact
+                    </a>
+                </li>
+
+                <li>
+
+                    <button
+                        class="bg-orange-500 text-black px-5 py-2 rounded-full font-semibold hover:bg-yellow-400">
+
+                        Order Now
+
+                    </button>
+
+                </li>
+
+            </ul>
 
         </div>
 
@@ -811,6 +876,54 @@
         </div>
 
     </footer>
+
+
+
+    <!-- ================= MOBILE MENU JAVASCRIPT ================= -->
+
+    <script>
+
+        const menuButton = document.getElementById("menuButton");
+        const mobileMenu = document.getElementById("mobileMenu");
+        const menuIcon = document.getElementById("menuIcon");
+
+        menuButton.addEventListener("click", function () {
+
+            mobileMenu.classList.toggle("hidden");
+
+            if (mobileMenu.classList.contains("hidden")) {
+
+                menuIcon.classList.remove("fa-xmark");
+                menuIcon.classList.add("fa-bars");
+
+            } else {
+
+                menuIcon.classList.remove("fa-bars");
+                menuIcon.classList.add("fa-xmark");
+
+            }
+
+        });
+
+
+        // Menu link click hone par menu close ho jayega
+
+        const mobileLinks = mobileMenu.querySelectorAll("a");
+
+        mobileLinks.forEach(function (link) {
+
+            link.addEventListener("click", function () {
+
+                mobileMenu.classList.add("hidden");
+
+                menuIcon.classList.remove("fa-xmark");
+                menuIcon.classList.add("fa-bars");
+
+            });
+
+        });
+
+    </script>
 
 </body>
 
